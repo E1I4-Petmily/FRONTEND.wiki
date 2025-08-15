@@ -1,5 +1,5 @@
 # Petmily FrontEnd
-| [김유진 (somin2352)](https://github.com/somin2352) | [이재연 (Jaeyeon-23)](https://github.com/Jaeyeon-23) |
+| [김유진 (KimYujin22)](https://github.com/KimYujin22) | [이재연 (Jaeyeon-23)](https://github.com/Jaeyeon-23) |
 |:--------------------------------------:|:------------------------------------:|
 | ![김유진의 프로필 사진](https://avatars.githubusercontent.com/u/164002759?v=4) | ![이재연의 프로필 사진](https://avatars.githubusercontent.com/u/200900585?v=4) |
 
