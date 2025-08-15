@@ -1,7 +1,7 @@
 # Petmily FrontEnd
 | [김유진 (KimYujin22)](https://github.com/KimYujin22) | [이재연 (Jaeyeon-23)](https://github.com/Jaeyeon-23) |
 |:--------------------------------------:|:------------------------------------:|
-| ![김유진의 프로필 사진](https://avatars.githubusercontent.com/u/164002759?v=4) | ![이재연의 프로필 사진](https://avatars.githubusercontent.com/u/200900585?v=4) |
+| ![김유진의 프로필 사진](https://avatars.githubusercontent.com/u/163673413?v=4) | ![이재연의 프로필 사진](https://avatars.githubusercontent.com/u/200900585?v=4) |
 
 ## 데일리 스크럼
 
