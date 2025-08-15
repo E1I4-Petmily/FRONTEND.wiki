@@ -27,4 +27,4 @@
 ## 주간 스프린트
 |   1주차   |   2주차   |   3주차   |   4주차   |   5주차   |
 |:---------:|:---------:|:--------:|:--------:|:---------:|
-| [스프린트1](https://github.com/Petmily/Petmily/wiki/스프린트1) | [스프린트2](https://github.com/Petmily/Petmily/wiki/스프린트2) | [스프린트3](https://github.com/Petmily/Petmily/wiki/스프린트3) | [스프린트4](https://github.com/Petmily/Petmily/wiki/스프린트4) | 스프린트5 |
+| [스프린트1](https://github.com/Petmily/Petmily/wiki/스프린트1) | [스프린트2]() | [스프린트3]() | [스프린트4]() | 스프린트5 |
